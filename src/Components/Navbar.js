@@ -1,4 +1,4 @@
-import logo from "../assets/logo.svg";
+import logo from "url:../assets/logo.svg";
 
 const Navbar = () => {
     return (
@@ -6,7 +6,7 @@ const Navbar = () => {
             <nav className="mx-auto flex h-17 w-[min(1160px,100%-40px)] items-center">
                 <div className="flex shrink-0 items-center gap-2.5">
                     <span className="grid h-9.5 w-9.5 place-items-center rounded-[11px] bg-[#0a2540]">
-                      <img src={logo} alt="CivicResolve logo" width="21" height="21" />
+                      <img src={logo.svg} alt="CivicResolve logo" width="21" height="21" />
                     </span>
                     <span className="font-['Plus_Jakarta_Sans',sans-serif] text-[1.22rem] font-extrabold tracking-[-0.02em] text-[#0a2540]">
                         Civic<span className="text-[#0070f3]">Resolve</span>
