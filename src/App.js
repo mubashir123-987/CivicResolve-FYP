@@ -1,5 +1,8 @@
+import Navbar from "./Components/Navbar";
+
+
 const App = () => {
-  return <h1>CivicResolve</h1>;
+  return(<Navbar/>);
 };
 
 export default App;
