@@ -1,12 +1,13 @@
-import logo from "url:../assets/logo.svg";
-
 const Navbar = () => {
     return (
         <header className="sticky top-0 z-60 border-b border-[#e2eaf2] bg-white/95 backdrop-blur-[10px]">
             <nav className="mx-auto flex h-17 w-[min(1160px,100%-40px)] items-center">
                 <div className="flex shrink-0 items-center gap-2.5">
                     <span className="grid h-9.5 w-9.5 place-items-center rounded-[11px] bg-[#0a2540]">
-                      <img src={logo.svg} alt="CivicResolve logo" width="21" height="21" />
+                      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+    <path d="m9 10 2 2 4-4" />
+</svg>
                     </span>
                     <span className="font-['Plus_Jakarta_Sans',sans-serif] text-[1.22rem] font-extrabold tracking-[-0.02em] text-[#0a2540]">
                         Civic<span className="text-[#0070f3]">Resolve</span>
