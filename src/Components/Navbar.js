@@ -1,16 +1,23 @@
-const Navbar = () =>{
-    return(
-        <header>
-            <nav>
-                <div>
-                    <span>C</span><span>CivicResolve</span>
+const Navbar = () => {
+    return (
+        <header className="sticky top-0 z-[60] border-b border-[#e2eaf2] bg-white/95 backdrop-blur-[10px]">
+            <nav className="mx-auto flex h-[68px] w-[min(1160px,100%-40px)] items-center">
+                <div className="flex shrink-0 items-center gap-2.5">
+                    <span className="grid h-[38px] w-[38px] place-items-center rounded-[11px] bg-[#0a2540] font-['Plus_Jakarta_Sans',sans-serif] text-lg font-extrabold text-white">C</span>
+                    <span className="font-['Plus_Jakarta_Sans',sans-serif] text-[1.22rem] font-extrabold tracking-[-0.02em] text-[#0a2540]">
+                        Civic<span className="text-[#0070f3]">Resolve</span>
+                    </span>
                 </div>
-                <div>
-                    <ul>
-                        <li>Home</li>
-                        <li>About</li>
-                        <li>Login</li>
-                        <li><button>Register</button></li>
+                <div className="ml-auto">
+                    <ul className="flex items-center gap-8">
+                        <li><a href="#" className="text-[0.98rem] font-semibold text-[#0070f3]">Home</a></li>
+                        <li><a href="#" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">About</a></li>
+                        <li><a href="#" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">Login</a></li>
+                        <li>
+                            <button className="cursor-pointer rounded-xl bg-[#0070f3] px-6 py-[11px] text-[0.98rem] font-semibold text-white hover:bg-[#005fd1]">
+                                Register
+                            </button>
+                        </li>
                     </ul>
                 </div>
             </nav>
