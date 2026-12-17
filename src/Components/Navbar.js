@@ -3,7 +3,12 @@ const Navbar = () => {
         <header className="sticky top-0 z-[60] border-b border-[#e2eaf2] bg-white/95 backdrop-blur-[10px]">
             <nav className="mx-auto flex h-[68px] w-[min(1160px,100%-40px)] items-center">
                 <div className="flex shrink-0 items-center gap-2.5">
-                    <span className="grid h-[38px] w-[38px] place-items-center rounded-[11px] bg-[#0a2540] font-['Plus_Jakarta_Sans',sans-serif] text-lg font-extrabold text-white">C</span>
+                    <span className="grid h-[38px] w-[38px] place-items-center rounded-[11px] bg-[#0a2540]">
+                        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" />
+                            <path d="m9 10.2 2.1 2.1L15.4 8" />
+                        </svg>
+                    </span>
                     <span className="font-['Plus_Jakarta_Sans',sans-serif] text-[1.22rem] font-extrabold tracking-[-0.02em] text-[#0a2540]">
                         Civic<span className="text-[#0070f3]">Resolve</span>
                     </span>
