@@ -1,7 +1,7 @@
 const HowItWorks = () =>{
     return(
         <section className="pt-9 pb-21">
-            <div className="mx-auto mb-11.5 max-w-[640px] text-center">
+            <div className="mx-auto mb-11.5 max-w-160 text-center">
                 <h2 className="font-['Plus_Jakarta_Sans',sans-serif] text-[clamp(1.75rem,3.6vw,2.5rem)] font-extrabold tracking-[-0.02em] text-[#0a2540]">How CivicResolve works</h2>
                 <p className="mt-3 text-[1.05rem] text-[#5b7186]">From the moment you spot a problem to the day it is verified fixed — three simple steps, no office visits, no phone queues.</p>
             </div>
