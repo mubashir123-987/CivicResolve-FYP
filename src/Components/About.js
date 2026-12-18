@@ -1,3 +1,5 @@
+
+
 const About = () =>{
     return (
         <><div>
@@ -58,3 +60,4 @@ const About = () =>{
         </section></>
     )
 }
+export default About;

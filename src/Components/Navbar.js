@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router";
 
 
 const Navbar = () => {
@@ -19,8 +20,8 @@ const Navbar = () => {
                 </div>
                 <div className="ml-auto hidden md:block">
                     <ul className="flex items-center gap-8">
-                        <li><a href="#" className="text-[0.98rem] font-semibold text-[#0070f3]">Home</a></li>
-                        <li><a href="#" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">About</a></li>
+                        <li><Link to="/"  className="text-[0.98rem] font-semibold text-[#0070f3]">Home</Link></li>
+                        <li><Link to="/about" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">About</Link></li>
                         <li><a href="#" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">Login</a></li>
                         <li>
                             <button className="cursor-pointer rounded-xl bg-[#0070f3] px-6 py-2.75 text-[0.98rem] font-semibold text-white hover:bg-[#005fd1]">
