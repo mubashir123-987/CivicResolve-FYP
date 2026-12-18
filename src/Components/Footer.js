@@ -13,7 +13,7 @@ const Footer = () =>{
                             </span>
                             <span className="font-['Plus_Jakarta_Sans',sans-serif] text-[1.06rem] font-extrabold text-white">Civic<span className="text-[#5ea9f8]">Resolve</span></span>
                         </div>
-                        <p className="max-w-[420px] text-[0.95rem]">Report civic problems in Rawalpindi and track them until they are fixed.</p>
+                        <p className="max-w-105 text-[0.95rem]">Report civic problems in Rawalpindi and track them until they are fixed.</p>
                     </div>
                     <div>
                         <h4 className="mb-2 font-['Plus_Jakarta_Sans',sans-serif] font-bold text-white">Contact</h4>
