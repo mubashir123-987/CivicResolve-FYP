@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router";
+import { Link, NavLink } from "react-router";
 
 
 const Navbar = () => {
@@ -20,8 +20,8 @@ const Navbar = () => {
                 </div>
                 <div className="ml-auto hidden md:block">
                     <ul className="flex items-center gap-8">
-                        <li><Link to="/"  className="text-[0.98rem] font-semibold text-[#0070f3]">Home</Link></li>
-                        <li><Link to="/about" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">About</Link></li>
+                        <li><NavLink to="/" className={({ isActive }) => `text-[0.98rem] font-semibold ${isActive ? "text-[#0070f3]" : "text-[#0a2540] hover:text-[#0070f3]"}`}>Home</NavLink></li>
+                        <li><NavLink to="/about" className={({ isActive }) => `text-[0.98rem] font-semibold ${isActive ? "text-[#0070f3]" : "text-[#0a2540] hover:text-[#0070f3]"}`}>About</NavLink></li>
                         <li><a href="#" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">Login</a></li>
                         <li>
                             <button className="cursor-pointer rounded-xl bg-[#0070f3] px-6 py-2.75 text-[0.98rem] font-semibold text-white hover:bg-[#005fd1]">
@@ -39,8 +39,8 @@ const Navbar = () => {
             {menuOpen && (
                 <div className="border-t border-[#e2eaf2] bg-white px-5 py-4 md:hidden">
                     <ul className="flex flex-col gap-1">
-                        <li><a href="#" onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-2.5 font-semibold text-[#0070f3]">Home</a></li>
-                        <li><a href="#" onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-2.5 font-semibold text-[#0a2540] hover:bg-[#f6f9fc]">About</a></li>
+                        <li><NavLink to="/" onClick={() => setMenuOpen(false)} className={({ isActive }) => `block rounded-lg px-3 py-2.5 font-semibold ${isActive ? "text-[#0070f3]" : "text-[#0a2540] hover:bg-[#f6f9fc]"}`}>Home</NavLink></li>
+                        <li><NavLink to="/about" onClick={() => setMenuOpen(false)} className={({ isActive }) => `block rounded-lg px-3 py-2.5 font-semibold ${isActive ? "text-[#0070f3]" : "text-[#0a2540] hover:bg-[#f6f9fc]"}`}>About</NavLink></li>
                         <li><a href="#" onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-2.5 font-semibold text-[#0a2540] hover:bg-[#f6f9fc]">Login</a></li>
                         <li>
                             <button onClick={() => setMenuOpen(false)} className="mt-2 w-full cursor-pointer rounded-xl bg-[#0070f3] px-6 py-3 font-semibold text-white hover:bg-[#005fd1]">Register</button>
