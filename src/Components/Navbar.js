@@ -1,4 +1,8 @@
+import { useState } from "react";
+
+
 const Navbar = () => {
+    const [menuOpen, setMenuOpen] = useState(false);
     return (
         <header className="sticky top-0 z-60 border-b border-[#e2eaf2] bg-white/95 backdrop-blur-[10px]">
             <nav className="mx-auto flex h-17 w-[min(1160px,100%-40px)] items-center">
@@ -25,7 +29,18 @@ const Navbar = () => {
                         </li>
                     </ul>
                 </div>
+                <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Open menu" aria-expanded={menuOpen}>☰</button>
             </nav>
+            {menuOpen && (
+              <div>
+                  <ul>
+                  <li><a href="#" onClick={() => setMenuOpen(false)}>Home</a></li>
+                  <li><a href="#" onClick={() => setMenuOpen(false)}>About</a></li>
+                  <li><a href="#" onClick={() => setMenuOpen(false)}>Login</a></li>
+                  <li><button onClick={() => setMenuOpen(false)}>Register</button></li>
+                  </ul>
+              </div>
+            )}
         </header>
     )
 }
