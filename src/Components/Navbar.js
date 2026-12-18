@@ -17,7 +17,7 @@ const Navbar = () => {
                         Civic<span className="text-[#0070f3]">Resolve</span>
                     </span>
                 </div>
-                <div className="ml-auto">
+                <div className="ml-auto hidden md:block">
                     <ul className="flex items-center gap-8">
                         <li><a href="#" className="text-[0.98rem] font-semibold text-[#0070f3]">Home</a></li>
                         <li><a href="#" className="text-[0.98rem] font-semibold text-[#0a2540] hover:text-[#0070f3]">About</a></li>
@@ -29,17 +29,23 @@ const Navbar = () => {
                         </li>
                     </ul>
                 </div>
-                <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Open menu" aria-expanded={menuOpen}>☰</button>
+                <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Open menu" aria-expanded={menuOpen} className="ml-auto grid h-10.5 w-10.5 cursor-pointer place-items-center rounded-[11px] border border-[#e2eaf2] bg-white md:hidden">
+                    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0a2540" strokeWidth="2.2" strokeLinecap="round">
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                    </svg>
+                </button>
             </nav>
             {menuOpen && (
-              <div>
-                  <ul>
-                  <li><a href="#" onClick={() => setMenuOpen(false)}>Home</a></li>
-                  <li><a href="#" onClick={() => setMenuOpen(false)}>About</a></li>
-                  <li><a href="#" onClick={() => setMenuOpen(false)}>Login</a></li>
-                  <li><button onClick={() => setMenuOpen(false)}>Register</button></li>
-                  </ul>
-              </div>
+                <div className="border-t border-[#e2eaf2] bg-white px-5 py-4 md:hidden">
+                    <ul className="flex flex-col gap-1">
+                        <li><a href="#" onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-2.5 font-semibold text-[#0070f3]">Home</a></li>
+                        <li><a href="#" onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-2.5 font-semibold text-[#0a2540] hover:bg-[#f6f9fc]">About</a></li>
+                        <li><a href="#" onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-2.5 font-semibold text-[#0a2540] hover:bg-[#f6f9fc]">Login</a></li>
+                        <li>
+                            <button onClick={() => setMenuOpen(false)} className="mt-2 w-full cursor-pointer rounded-xl bg-[#0070f3] px-6 py-3 font-semibold text-white hover:bg-[#005fd1]">Register</button>
+                        </li>
+                    </ul>
+                </div>
             )}
         </header>
     )
